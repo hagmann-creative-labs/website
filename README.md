@@ -15,6 +15,6 @@ Keine Cookies, kein Tracking, keine externen Schriften.
 
 ## Pflege
 
-- E-Mail-Adresse steht in allen drei Seiten (`alex@hagmannlabs.de`).
-- Datenschutzerklärung anpassen, sobald neue Dienste in die App kommen (z. B. In-App-Käufe, Analyse).
+- E-Mail-Adresse steht in allen vier Seiten (`alex@hagmannlabs.de`).
+- Datenschutzerklärung (deutsch `datenschutz.html`, englisch `privacy.html`, immer beide zusammen) anpassen, sobald neue Dienste in die App kommen (z. B. In-App-Käufe, Analyse).
 - Wechsel des Hostings → Abschnitt 3 „Hosting“ in `datenschutz.html` anpassen.
